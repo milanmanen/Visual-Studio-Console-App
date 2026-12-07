@@ -14,7 +14,8 @@ namespace Visual_Studio_Console_App
             Opdracht2 opdracht2 = new Opdracht2();
             Opdracht3 opdracht3 = new Opdracht3();
             Opdracht4 opdracht4 = new Opdracht4();
-            opdracht4.Start();
+            Opdracht5 opdracht5 = new Opdracht5();
+            opdracht5.Start();
         }
     }
 }
